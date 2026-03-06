@@ -1,0 +1,96 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: linear-gradient(
+        rgba(255,255,255,0.65),
+        rgba(255,255,255,0.65)
+    ),
+    url("brazillian\ phonk.jpg"); 
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.page {
+    max-width: 1000px;
+    margin: 60px auto;
+    background: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.hero {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("1fa1edd1141af60fc2b152cb19f1a90b.jpg");
+
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    padding: 40px 10px;
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #1e88e5;
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.nav-button {
+    display: block;
+    width: 350px;
+    padding: 22px 0;
+    background: linear-gradient(135deg, #1e88e5, #42a5f5);
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    margin: 60px auto 0 auto;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.nav-button:hover {
+    transform: scale(1.08);
+}
+
+.corner-gif {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 150px;
+    animation: float 3s ease-in-out infinite;
+    z-index: 999;
+}
